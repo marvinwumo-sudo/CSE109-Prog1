@@ -83,9 +83,4 @@ git clone https://gitlab.com/<your user name>-cse109/<assignment name>
 
 3. Write the necessary code to get your project to pass the tests.
 
-4. Commit the changes you made locally to your gitlab repository. Follow the instructions [here](https://githowto.com/staging_and_committing) (read sections 6, 7 and 8) about staging and committing changes.
-
-5. Check the status of your commit with the appropriate values substituted to customize it for you at: 
-```
-https://gitlab.com/<your user name>-cse109/<assignment name>/pipelines
-```
+4. Push the changes you made locally to your gitlab repository. Follow the instructions [here](https://githowto.com/staging_and_committing) (read sections 6, 7 and 8) about staging and committing changes.
