@@ -1,6 +1,8 @@
-# CSE109 Systems Software - Spring 2022 - Homework 2 - my_which
+# CSE109 - Systems Software - Summer 2022 - Homework 2
 
-**Due Date: 2/14/2022 EOD**
+# my_which
+
+**Due Date: 7/18/2022 EOD**
 
 ## Assignment
 
@@ -53,19 +55,13 @@ Your program should:
   - If `-a` is passed into the program, continue looping through the remaining directories in the PATH to find duplicate files.
 - Return the appropriate value from the program according to the man page.
 
-## file_exists()
+### file_exists()
 
-In a static library, implement the function `file_exists()`. You will link to this library from `main.c` and use this function to implement the logic of your program.
+In main.c, implement the following function:
 
 - `file_exists()` - Takes as input a path to a file, and determines if the file exists and is executable (the [`access()`](https://linux.die.net/man/2/access) function might help you here). Returns 0 if it does not, 1 if it does.
 
-You may implement more functions in your library as needed. Modify the Makefile to compile `main.c` to the executable `my_which`. Store this binary in `build/bin`. Store object files in `build/objects`. Store library in `build/lib`.
-
-## Makefile
-
-Modify the `Makefile` such that the command `make install` compiles the `my_which` binary to `/build/bin`. Implement `make clean` to remove the `/build/bin` folder and all contents.
-
-# Instructions
+## Instructions
 
 The process of working on assignments will proceed as follows:
 
