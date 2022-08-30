@@ -1,8 +1,8 @@
-# CSE109 - Systems Software - Summer 2022 - Homework 2
+# CSE109 - Systems Software - Fall 2022
 
-# my_which
+# Homework 2 - my_which
 
-**Due Date: 7/18/2022 EOD**
+**Due Date: 9/5/2022 EOD**
 
 ## Assignment
 
