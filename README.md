@@ -41,25 +41,34 @@ EXIT STATUS
 
 Your program should behave exactly the same way as `which`, including the flags and the output values. 
 
-Your program should:
+Make sure your program can do the following. You must make one commit per bullet item.
+
+### `main()`
+
+In the `int main(int argc, char** argv)` function:
 
 - Read in the `PATH` variable. Save it to a variable local to your program.
+       - Split the `PATH` variable into a list of directories. 
+
 - Read and parse command line inputs.
-- Recognize all flags passed as inputs, separate them from the file names
-- Determine if the `-a` flag is passed, and if unknown flags are passed.
-- Iterate through the `PATH` directories and look inside each one to check if:
-  - A file with that name exists in that directory
-  - If the file exists, is it an executable?
-  - If both conditions are true, then print the path and the filename to `stdout`.
-  - Move on to the next filename if the `-a` flag is not passed into the program. 
-  - If `-a` is passed into the program, continue looping through the remaining directories in the PATH to find duplicate files.
+       - Recognize all flags passed as inputs, separate them from the file names
+       - Determine if the `-a` flag is passed, and if unknown flags are passed.
+
+- Iterate through the `PATH` directories
+  - Iterate through the file names
+    - Concatenate the file name to the path directory.
+    - Determine whether or not this is a valid executable file
+       - If it is then print the concatenated path and the filename to `stdout`.
+    - Move on to the next filename if the `-a` flag is not passed into the program. 
+    - If `-a` is passed into the program, continue looping through the remaining directories in the PATH to find duplicate files.
+
 - Return the appropriate value from the program according to the man page.
 
-### file_exists()
+### `file_exists()`
 
-In main.c, implement the following function:
+In main.c, implement the following function. Make at least 1 commit:
 
-- `file_exists()` - Takes as input a path to a file, and determines if the file exists and is executable (the [`access()`](https://linux.die.net/man/2/access) function might help you here). Returns 0 if it does not, 1 if it does.
+- `int file_exists(char* path)` - Takes as input a path to a file, and determines if the file exists and is executable (the [`access()`](https://linux.die.net/man/2/access) function might help you here). Returns 0 if the file doesn't exist or is exetuable. Return 1 if it exsists and is executable.
 
 ## Instructions
 
