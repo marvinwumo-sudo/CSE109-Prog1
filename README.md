@@ -1,8 +1,8 @@
-# CSE109 - Systems Software - Fall 2022
+# CSE109 - Systems Software - Spring 2023
 
-# Homework 2 - my_which
+# Programming Assignment 1 - my_which
 
-**Due Date: 9/5/2022 EOD**
+**Due Date: 2/19/2023 EOD**
 
 ## Assignment
 
